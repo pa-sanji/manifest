@@ -12,7 +12,7 @@
     <linkfile src="tools" dest="build/tools" />
   </project>
   <remove-project name="platform/build/release" />
-  <project path="build/release" name="android_build_release" remote="arcvelle" />
+  <project path="build/release" name="android_build_release" remote="pa-sanji" />
   <remove-project name="platform/build/soong" />
   <project path="build/soong" name="android_build_soong" remote="arcvelle">
     <linkfile src="root.bp" dest="Android.bp" />
@@ -57,15 +57,15 @@
 
   <!-- Frameworks -->
   <remove-project name="platform/frameworks/av" />
-  <project path="frameworks/av" name="android_frameworks_av" remote="arcvelle" />
+  <project path="frameworks/av" name="android_frameworks_av" remote="pa-sanji" revision="vertex" />
   <remove-project name="platform/frameworks/base" />
-  <project path="frameworks/base" name="android_frameworks_base" remote="arcvelle" />
+  <project path="frameworks/base" name="frameworks_base" remote="pa-sanji" />
   <remove-project name="platform/frameworks/libs/systemui" />
   <project path="frameworks/libs/systemui" name="android_frameworks_libs_systemui" remote="arcvelle" />
   <remove-project name="platform/frameworks/native" />
   <project path="frameworks/native" name="android_frameworks_native" remote="arcvelle" />
   <remove-project name="platform/frameworks/opt/telephony" />
-  <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="arcvelle" />
+  <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="pa-sanji" />
 
   <!-- Hardware -->
   <remove-project name="platform/hardware/interfaces" />
@@ -78,7 +78,7 @@
   <project path="hardware/st/nfc" name="android_hardware_st_nfc" remote="arcvelle" />
 
   <!-- Manifest -->
-  <project path="manifest" name="manifest" remote="arcvelle" />
+  <project path="manifest" name="manifest" remote="pa-sanji" revision="vertex" />
 
   <!-- Packages -->
   <project path="packages/apps/aptxals" name="android_packages_apps_aptxals" remote="arcvelle" />
@@ -87,11 +87,11 @@
   <remove-project name="platform/packages/apps/ContactsPicker" />
   <project path="packages/apps/ContactsPicker" name="android_packages_apps_ContactsPicker" remote="arcvelle" />
   <remove-project name="platform/packages/apps/Launcher3" />
-  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" remote="arcvelle" />
+  <project path="packages/apps/Launcher3" name="packages_apps_Launcher3" remote="pa-sanji" />
   <project path="packages/apps/ParanoidSettings" name="android_packages_apps_ParanoidSettings" remote="arcvelle" />
   <project path="packages/apps/ParanoidSystemUI" name="android_packages_apps_Paranoid_SystemUI" remote="arcvelle" />
   <remove-project name="platform/packages/apps/Settings" />
-  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="arcvelle" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="pa-sanji" />
   <remove-project name="platform/packages/apps/ThemePicker" />
   <project path="packages/apps/ThemePicker" name="android_packages_apps_ThemePicker" remote="arcvelle" />
   <remove-project name="platform/packages/apps/TV" />
@@ -152,10 +152,10 @@
   <project path="system/zygote" name="android_system_zygote" remote="arcvelle" />
 
   <!-- Vendor -->
-  <project path="vendor/aospa" name="android_vendor_aospa" remote="arcvelle">
+  <project path="vendor/aospa" name="android_vendor_aospa" remote="pa-sanji">
     <linkfile src="build.sh" dest="rom-build.sh" />
   </project>
-  <project path="vendor/qcom/common" name="proprietary_vendor_qcom_common" remote="arcvelle" />
+  <project path="vendor/qcom/common" name="proprietary_vendor_qcom_common" remote="pa-sanji" revision="alioth-a17-bringup" />
   <remove-project name="platform/vendor/qcom-opensource/display-commonsys-intf" />
   <project path="vendor/qcom/opensource/commonsys-intf/display" name="android_vendor_qcom_opensource_commonsys-intf_display" remote="arcvelle" />
   <remove-project name="platform/vendor/qcom-opensource/bluetooth" />

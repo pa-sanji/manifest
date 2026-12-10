@@ -56,6 +56,11 @@
   <remote  name="arcvelle-priv"
            fetch="ssh://git@github.com/ArcvelleOS" />
 
+  <!-- pa-sanji forks -->
+  <remote  name="pa-sanji"
+           fetch="https://github.com/pa-sanji"
+           revision="arc" />
+
   <include name="aosp.xml"/>
   <include name="aospa.xml"/>
   <include name="obsolete.xml"/>

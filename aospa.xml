@@ -6,8 +6,10 @@
   <project path="bootable/recovery" name="AOSPA/android_bootable_recovery" remote="aospa" />
 
   <!-- Device -->
+  <remove-project name="device/qcom/sepolicy" />
+  <project path="device/qcom/sepolicy" name="device_qcom_sepolicy" remote="pa-sanji" revision="calcite" />
   <remove-project name="device/qcom/sepolicy_vndr" />
-  <project path="device/qcom/sepolicy_vndr" name="AOSPA/android_device_qcom_sepolicy_vndr" remote="aospa" />
+  <project path="device/qcom/sepolicy_vndr" name="android_device_qcom_sepolicy_vndr" remote="pa-sanji" revision="calcite" />
   <project path="device/qcom/kernelscripts" name="AOSPA/android_kernel_build" remote="aospa" >
     <linkfile dest="vendor/qcom/build/tasks/kernel_definitions.mk" src="kernel_definitions.mk"/>
   </project>
@@ -35,7 +37,7 @@
 
   <!-- Kernel -->
   <remove-project name="kernel/configs" />
-  <project path="kernel/configs" name="AOSPA/android_kernel_configs" remote="aospa" />
+  <project path="kernel/configs" name="android_kernel_configs" remote="pa-sanji" revision="calcite" />
 
   <!-- Packages (Custom) -->
   <project path="packages/apps/Aperture" name="LineageOS/android_packages_apps_Aperture" revision="lineage-23.2" remote="github" />
@@ -62,7 +64,7 @@
   <!-- Vendor (AOSPA) -->
   <project path="vendor/aospa/prebuilt" name="android_vendor_aospa_prebuilt" remote="blobs-gitlab" />
   <project path="vendor/aospa/translations" name="AOSPA/android_vendor_aospa_translations" remote="aospa" />
-  <project path="vendor/google/gms" name="android_vendor_google_gms" remote="blobs" clone-depth="1" />
+  <project path="vendor/google/gms" name="android_vendor_google_gms" remote="pa-sanji" revision="arc" clone-depth="1" />
   <project path="vendor/google/pixel" name="android_vendor_google_pixel" remote="blobs" clone-depth="1" />
   <project path="vendor/qcom/sdclang" name="proprietary_vendor_qcom_sdclang" remote="blobs" revision="disabled" />
 
